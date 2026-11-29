@@ -22,45 +22,30 @@
   },
   "links": [],
   "downloads": {
-    "xmb11nfc": {
+    "xmb10": {
       "version": "1.0.0",
-      "file_name": "downloads/小米手环11-release-1.0.0.rpk",
-      "versionCode": 120
-    },
-    "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/小米手环11-release-1.0.0.rpk",
-      "versionCode": 120
-    },
-    "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/小米手环10Pro-release-1.0.0.rpk",
-      "versionCode": 119
+      "file_name": "downloads/小米手环10-release-1.0.0.rpk",
+      "versionCode": 118
     },
     "xmb10nfc": {
       "version": "1.0.0",
       "file_name": "downloads/小米手环10-release-1.0.0.rpk",
       "versionCode": 118
     },
-    "xmb10": {
+    "xmb10p": {
       "version": "1.0.0",
-      "file_name": "downloads/小米手环10-release-1.0.0.rpk",
-      "versionCode": 118
+      "file_name": "downloads/小米手环10Pro-release-1.0.0.rpk",
+      "versionCode": 119
     },
-    "xmrw6": {
+    "xmb11": {
       "version": "1.0.0",
-      "file_name": "downloads/红米手表6-release-1.0.0.rpk",
-      "versionCode": 122
+      "file_name": "downloads/小米手环11-release-1.0.0.rpk",
+      "versionCode": 120
     },
-    "xmws5": {
+    "xmb11nfc": {
       "version": "1.0.0",
-      "file_name": "downloads/小米手表S5-release-1.0.0.rpk",
-      "versionCode": 125
-    },
-    "xmws541": {
-      "version": "1.0.0",
-      "file_name": "downloads/小米手表S5-release-1.0.0.rpk",
-      "versionCode": 125
+      "file_name": "downloads/小米手环11-release-1.0.0.rpk",
+      "versionCode": 120
     }
   },
   "ext": {

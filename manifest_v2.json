@@ -1,6 +1,6 @@
 {
   "item": {
-    "id": "cn.cafestella.qihe",
+    "id": "cn.qihe.cafestella",
     "restype": "quick_app",
     "name": "星光咖啡馆与死神之蝶",
     "description": "# 《星光咖啡馆与死神之蝶》完整移植版\n\n## ✨ 移植特性\n- 🖼️ **全CG收录**，支持**左右拖动**浏览，事件CG + SD演出图共 **1673 张**\n- 🌸 **五条个人线**，共通线分岐后各入角色线，完整收录全部结局\n- 🎨 **CG鉴赏模式**，长按一键隐藏界面专心看图\n- 💾 **自动存档** + **手动存档槽**，断点续读、进度无忧\n- ⌨️ **打字机动画**效果，沉浸式阅读体验\n- ▶️ **支持自动播放**，可调速度、解放双手\n- 👆 **长按隐藏菜单**，画面全屏更清爽\n- 📊 **流程图**，235 节点一览全线路走向\n- ⚙️ **多级设置**：显示速度 / 文字大小 / 自动播放速度 / 亮度 自由调节\n\n---\n\n## ✅ 使用方法\n**AstroBox插件**：安装**星光咖啡馆导入器**插件进行资源导入以及存档管理等功能\n# ***<u>安装前务必重启一次手环！</u>***\n# ***<u>安装前务必重启一次手环！</u>***\n---\n\n## 📢 玩家交流\n**QQ群**：`1105166284`\n\n---\n\n## 📖 作品简介\n《星光咖啡馆与死神之蝶》是 YUZUSOFT 出品、Hikari Field 官方中文版的纯爱恋爱游戏。\n\n主人公继承了亡父的遗志，在青梅竹马与朋友的帮助下开设了咖啡馆「Stella」。然而，自称死神的神秘少女**神野栞那**出现在他面前，宣称他将在不久后离世——就此打破了平静的日常。在等待命运揭晓的日子里，他与咖啡馆里相识的**夏目、墨染希、愛衣、涼音**，以及栞那，各自展开了一段温柔而不舍的故事。\n\n本移植版完整收录**共通线与五条个人线**共 69 章，约 **140 小时**的沉浸式剧情，全部离线内置，按线路同步到手环即可连续阅读。\n\n# ***<u>星光咖啡馆第一个版本。本质是月底冲销量，bug 较多功能不完善，如果安装过程不当可能损坏设备。且存储空间占用大（40mb）介意可等之后完善！！！</u>***\n\n> 关于收费 项目收取的费用，仅用于分担内容整理、运行维护、设备适配以及第三方人工智能服务等实际支出。\n> 该费用不代表原作商品售价，不包含原作购买资格、正版授权或商业发行许可，也不构成对原作内容的销售或再授权。\n> 如相关权利人认为本项目中的某项内容侵犯其合法权益，请通过以下邮箱联系：3576325016@qq.com",
@@ -8,7 +8,8 @@
       "media/0390c973512c97dbae13933c299f5a1b.jpg",
       "media/小米手环10-首页.png",
       "media/小米手环10Pro-首页.png",
-      "media/6381f9c524e4e3783bd15f5d8a21e6c1.jpg"
+      "media/6381f9c524e4e3783bd15f5d8a21e6c1.jpg",
+      "media/8305.png"
     ],
     "icon": "media/icon.png",
     "cover": "media/0390c973512c97dbae13933c299f5a1b.jpg",
@@ -22,43 +23,43 @@
   "links": [],
   "downloads": {
     "xmb11nfc": {
-      "version": "0.8.2",
-      "file_name": "downloads/小米手环11-release-0.8.2.rpk",
+      "version": "1.0.0",
+      "file_name": "downloads/小米手环11-release-1.0.0.rpk",
       "versionCode": 120
     },
     "xmb11": {
-      "version": "0.8.2",
-      "file_name": "downloads/小米手环11-release-0.8.2.rpk",
+      "version": "1.0.0",
+      "file_name": "downloads/小米手环11-release-1.0.0.rpk",
       "versionCode": 120
     },
     "xmb10p": {
-      "version": "0.8.2",
-      "file_name": "downloads/小米手环10Pro-release-0.8.2.rpk",
+      "version": "1.0.0",
+      "file_name": "downloads/小米手环10Pro-release-1.0.0.rpk",
       "versionCode": 119
     },
     "xmb10nfc": {
-      "version": "0.8.2",
-      "file_name": "downloads/小米手环10-release-0.8.2.rpk",
+      "version": "1.0.0",
+      "file_name": "downloads/小米手环10-release-1.0.0.rpk",
       "versionCode": 118
     },
     "xmb10": {
-      "version": "0.8.2",
-      "file_name": "downloads/小米手环10-release-0.8.2.rpk",
+      "version": "1.0.0",
+      "file_name": "downloads/小米手环10-release-1.0.0.rpk",
       "versionCode": 118
     },
     "xmrw6": {
-      "version": "0.8.2",
-      "file_name": "downloads/红米手表6-release-0.8.2.rpk",
+      "version": "1.0.0",
+      "file_name": "downloads/红米手表6-release-1.0.0.rpk",
       "versionCode": 122
     },
     "xmws5": {
-      "version": "0.8.2",
-      "file_name": "downloads/小米手表S5-release-0.8.2.rpk",
+      "version": "1.0.0",
+      "file_name": "downloads/小米手表S5-release-1.0.0.rpk",
       "versionCode": 125
     },
     "xmws541": {
-      "version": "0.8.2",
-      "file_name": "downloads/小米手表S5-release-0.8.2.rpk",
+      "version": "1.0.0",
+      "file_name": "downloads/小米手表S5-release-1.0.0.rpk",
       "versionCode": 125
     }
   },

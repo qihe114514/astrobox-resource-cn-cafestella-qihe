@@ -66,6 +66,14 @@
     "nsfw": {
       "reason": "色情或带有性暗示的内容"
     },
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "星光咖啡馆导入器"
+        }
+      ]
+    }
   }
 }

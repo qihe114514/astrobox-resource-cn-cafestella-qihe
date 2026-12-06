@@ -23,89 +23,84 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手环10_11-release-1.0.2(1).rpk",
-      "versionCode": 193
+      "version": "1.0.4",
+      "file_name": "downloads/小米手环10_11-release-1.0.4.rpk",
+      "versionCode": 195
     },
     "xmb10nfc": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手环10_11-release-1.0.2(1).rpk",
-      "versionCode": 193
+      "version": "1.0.4",
+      "file_name": "downloads/小米手环10_11-release-1.0.4.rpk",
+      "versionCode": 195
     },
     "xmb10p": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手环9Pro_10Pro-release-1.0.2(1).rpk",
-      "versionCode": 192
+      "version": "1.0.4",
+      "file_name": "downloads/小米手环9Pro_10Pro-release-1.0.4.rpk",
+      "versionCode": 194
     },
     "xmb11": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手环10_11-release-1.0.2(1).rpk",
-      "versionCode": 193
+      "version": "1.0.4",
+      "file_name": "downloads/小米手环10_11-release-1.0.4.rpk",
+      "versionCode": 195
     },
     "xmb11nfc": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手环10_11-release-1.0.2(1).rpk",
-      "versionCode": 193
+      "version": "1.0.4",
+      "file_name": "downloads/小米手环10_11-release-1.0.4.rpk",
+      "versionCode": 195
     },
     "xmrw6": {
-      "version": "1.0.2",
-      "file_name": "downloads/红米手表5_6-release-1.0.2(1).rpk",
-      "versionCode": 196
+      "version": "1.0.4",
+      "file_name": "downloads/红米手表5_6-release-1.0.4.rpk",
+      "versionCode": 198
     },
     "xmrw5xring": {
-      "version": "1.0.2",
-      "file_name": "downloads/红米手表5_6-release-1.0.2(1).rpk",
-      "versionCode": 196
+      "version": "1.0.4",
+      "file_name": "downloads/红米手表5_6-release-1.0.4.rpk",
+      "versionCode": 198
     },
     "xmrw5": {
-      "version": "1.0.2",
-      "file_name": "downloads/红米手表5_6-release-1.0.2(1).rpk",
-      "versionCode": 196
+      "version": "1.0.4",
+      "file_name": "downloads/红米手表5_6-release-1.0.4.rpk",
+      "versionCode": 198
     },
     "xmb9p": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手环9Pro_10Pro-release-1.0.2(1).rpk",
-      "versionCode": 192
+      "version": "1.0.4",
+      "file_name": "downloads/小米手环9Pro_10Pro-release-1.0.4.rpk",
+      "versionCode": 194
     },
     "xmws3": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手表S3_S4-release-1.0.2(1).rpk",
-      "versionCode": 198
+      "version": "1.0.4",
+      "file_name": "downloads/小米手表S3_S4-release-1.0.4.rpk",
+      "versionCode": 200
     },
     "xmws4xring": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手表S3_S4-release-1.0.2(1).rpk",
-      "versionCode": 198
+      "version": "1.0.4",
+      "file_name": "downloads/小米手表S3_S4-release-1.0.4.rpk",
+      "versionCode": 200
     },
     "xmws441": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手表S3_S4-release-1.0.2(1).rpk",
-      "versionCode": 198
+      "version": "1.0.4",
+      "file_name": "downloads/小米手表S3_S4-release-1.0.4.rpk",
+      "versionCode": 200
     },
     "xmws4": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手表S3_S4-release-1.0.2(1).rpk",
-      "versionCode": 198
+      "version": "1.0.4",
+      "file_name": "downloads/小米手表S3_S4-release-1.0.4.rpk",
+      "versionCode": 200
     },
     "xmws541": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手表S5-release-1.0.2(1).rpk",
-      "versionCode": 200
+      "version": "1.0.4",
+      "file_name": "downloads/小米手表S5-release-1.0.4.rpk",
+      "versionCode": 202
     },
     "xmws5": {
-      "version": "1.0.2",
-      "file_name": "downloads/小米手表S5-release-1.0.2(1).rpk",
-      "versionCode": 200
+      "version": "1.0.4",
+      "file_name": "downloads/小米手表S5-release-1.0.4.rpk",
+      "versionCode": 202
     }
   },
   "ext": {
     "nsfw": {
       "reason": "色情或带有性暗示的内容"
-    },
-    "forceUpdate": {
-      "version": "1.0.2",
-      "strategy": "prompt",
-      "reason": "完美の动画效果，以及全新的流程图"
     },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {

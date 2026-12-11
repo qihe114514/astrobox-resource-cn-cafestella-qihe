@@ -25,82 +25,87 @@
     "xmb10": {
       "version": "1.0.4",
       "file_name": "downloads/小米手环10_11-release-1.0.4.rpk",
-      "versionCode": 195
+      "versionCode": 196
     },
     "xmb10nfc": {
       "version": "1.0.4",
       "file_name": "downloads/小米手环10_11-release-1.0.4.rpk",
-      "versionCode": 195
+      "versionCode": 196
     },
     "xmb10p": {
       "version": "1.0.4",
       "file_name": "downloads/小米手环9Pro_10Pro-release-1.0.4.rpk",
-      "versionCode": 194
+      "versionCode": 195
     },
     "xmb11": {
       "version": "1.0.4",
       "file_name": "downloads/小米手环10_11-release-1.0.4.rpk",
-      "versionCode": 195
+      "versionCode": 196
     },
     "xmb11nfc": {
       "version": "1.0.4",
       "file_name": "downloads/小米手环10_11-release-1.0.4.rpk",
-      "versionCode": 195
+      "versionCode": 196
     },
     "xmrw6": {
       "version": "1.0.4",
       "file_name": "downloads/红米手表5_6-release-1.0.4.rpk",
-      "versionCode": 198
+      "versionCode": 199
     },
     "xmrw5xring": {
       "version": "1.0.4",
       "file_name": "downloads/红米手表5_6-release-1.0.4.rpk",
-      "versionCode": 198
+      "versionCode": 199
     },
     "xmrw5": {
       "version": "1.0.4",
       "file_name": "downloads/红米手表5_6-release-1.0.4.rpk",
-      "versionCode": 198
+      "versionCode": 199
     },
     "xmb9p": {
       "version": "1.0.4",
       "file_name": "downloads/小米手环9Pro_10Pro-release-1.0.4.rpk",
-      "versionCode": 194
+      "versionCode": 195
     },
     "xmws3": {
       "version": "1.0.4",
       "file_name": "downloads/小米手表S3_S4-release-1.0.4.rpk",
-      "versionCode": 200
+      "versionCode": 201
     },
     "xmws4xring": {
       "version": "1.0.4",
       "file_name": "downloads/小米手表S3_S4-release-1.0.4.rpk",
-      "versionCode": 200
+      "versionCode": 201
     },
     "xmws441": {
       "version": "1.0.4",
       "file_name": "downloads/小米手表S3_S4-release-1.0.4.rpk",
-      "versionCode": 200
+      "versionCode": 201
     },
     "xmws4": {
       "version": "1.0.4",
       "file_name": "downloads/小米手表S3_S4-release-1.0.4.rpk",
-      "versionCode": 200
+      "versionCode": 201
     },
     "xmws541": {
       "version": "1.0.4",
       "file_name": "downloads/小米手表S5-release-1.0.4.rpk",
-      "versionCode": 202
+      "versionCode": 203
     },
     "xmws5": {
       "version": "1.0.4",
       "file_name": "downloads/小米手表S5-release-1.0.4.rpk",
-      "versionCode": 202
+      "versionCode": 203
     }
   },
   "ext": {
     "nsfw": {
       "reason": "色情或带有性暗示的内容"
+    },
+    "forceUpdate": {
+      "version": "1.0.4",
+      "strategy": "prompt",
+      "reason": "大幅缩小了包体和资源包大小！解决了安装失败的问题！建议更新。重要：请删除资源包后重新推送！请删除资源包后重新推送！请删除资源包后重新推送！"
     },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
